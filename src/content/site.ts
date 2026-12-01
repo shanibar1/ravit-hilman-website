@@ -54,7 +54,7 @@ export const site = {
     // Public URL (canonical + Open Graph).
     url: 'https://shanibar1.github.io/ravit-hilman-website/',
     ogImage: 'images/og-image.jpg',
-    themeColor: '#6E6A47',
+    themeColor: '#5E7150',
   },
 
   // ── Navigation (anchors to sections on the single page) ───────────────────
@@ -68,17 +68,10 @@ export const site = {
 
   // ── Hero (פתיחה) ──────────────────────────────────────────────────────────
   hero: {
-    eyebrow: 'מטפלת רגשית באמצעות אומנות',
     headlineTop: 'ליווי רגשי',
     headlineAccent: 'דרך שיחה ויצירה',
     intro:
       'אני רוית הילמן, מטפלת רגשית באמצעות אומנות בחיפה. אני מלווה מתבגרים, מבוגרים והורים, במרחב מכבד ונטול שיפוטיות, שבו אפשר לפגוש את מה שעולה, בקצב אישי ובלי צורך להרשים אף אחד.',
-    // Short, scannable facts shown under the intro.
-    meta: [
-      'קליניקה בחיפה',
-      'מתבגרים · מבוגרים · הורים',
-      'פגישות פנים אל פנים',
-    ] as readonly string[],
     ctaLabel: 'ליצירת קשר',
     ctaHref: '#contact',
     image: {
@@ -178,6 +171,12 @@ export const site = {
         question: 'עם מי את עובדת?',
         answer:
           'עם מתבגרים, עם מבוגרים, ועם הורים המבקשים ליווי והדרכה.',
+      },
+      {
+        // REVIEW (new copy): explains combining conversation and art — for Ravit's approval.
+        question: 'איך משתלבות השיחה והיצירה בטיפול?',
+        answer:
+          'לצד השיחה אפשר להשתמש בחומרים וביצירה כדי לגעת במה שקשה לבטא במילים. היצירה פותחת דרך נוספת להתבונן, להבין ולעבד, בקצב שמתאים לכם. אין צורך בידע או בניסיון קודם.',
       },
       {
         // REVIEW: proposed FAQ about art therapy — awaiting Ravit's approval.

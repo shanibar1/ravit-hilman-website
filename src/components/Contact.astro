@@ -91,7 +91,7 @@ const mapsHref = contact.mapsAddress
 <style>
   .contact { background: var(--ivory-soft); }
   .contact-card {
-    background: var(--ink);
+    background: var(--ink-deep);
     color: var(--ivory);
     border-radius: var(--radius-lg);
     padding: clamp(2rem, 1.4rem + 4vw, 4.5rem);
@@ -104,22 +104,12 @@ const mapsHref = contact.mapsAddress
   .contact-heading {
     color: var(--ivory);
     font-size: var(--step-3);
+    font-weight: 800;
+    letter-spacing: -0.03em;
     margin: 0 0 1rem;
-    padding-top: 1.1rem;
-    position: relative;
   }
-  .contact-heading::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    inset-inline-start: 0;
-    width: 42px;
-    height: 3px;
-    border-radius: 2px;
-    background: #CFC8A6;
-  }
-  .contact-lead { font-size: var(--step-1); color: var(--clay-deep); margin-bottom: 0.9rem; }
-  .contact-invitation { color: #D6CDBF; max-width: 48ch; }
+  .contact-lead { font-size: var(--step-1); color: #CBD6BF; margin-bottom: 0.9rem; }
+  .contact-invitation { color: #BFCBB4; max-width: 48ch; }
 
   .contact-details {
     margin-top: 1.8rem;
@@ -132,7 +122,7 @@ const mapsHref = contact.mapsAddress
     display: flex;
     align-items: center;
     gap: 0.5rem;
-    color: #CFC8A6;
+    color: #C6D3B6;
     font-size: var(--step--1);
     font-weight: 500;
     margin-bottom: 0.2rem;
@@ -140,7 +130,7 @@ const mapsHref = contact.mapsAddress
   .contact-details dt svg { width: 1.1em; height: 1.1em; }
   .contact-details dd { color: var(--ivory); font-size: var(--step-0); }
   .contact-details dd a { text-decoration: underline; text-underline-offset: 3px; }
-  .contact-details dd a:hover { color: #CFC8A6; }
+  .contact-details dd a:hover { color: #C6D3B6; }
 
   .contact-actions { display: grid; gap: 0.9rem; align-content: center; }
   .contact-btn { width: 100%; }
